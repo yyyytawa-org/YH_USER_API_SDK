@@ -16,7 +16,7 @@ class tool:
                 "file": "chat68-file",
                 "image": "chat68",
                 "audio": "chat68-audio",
-                "video": "chat68",
+                "video": "chat68-video",
                 "group_disk": "chat68-file"
             }
             client = misc(self.token)

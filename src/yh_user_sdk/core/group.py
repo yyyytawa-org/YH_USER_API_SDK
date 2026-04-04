@@ -53,12 +53,13 @@ class group:
         response = request_api("info", headers, data = payload,msg_name = "info")
         return response
 
-    def list_member(self, group_id: str, size = 50, page = 1):
+    def list_member(self, group_id: str, size = 50, page = 1, search = ""):
         headers = {"token": self.token}
         request = group_pb2.list_member_send()
         request.group_id = group_id
         request.data.size = int(size)
         request.data.page = int(page)
+        request.word = search
         payload = request.SerializeToString()
         response = request_api("list-member", headers, data = payload, msg_name = "list_member")
         return response

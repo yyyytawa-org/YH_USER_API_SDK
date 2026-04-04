@@ -1,3 +1,6 @@
+### 0.1.14
+group 中 list_member 新增 search 参数.  
+
 ### 0.1.13
 新增 msg 的引用图片 url,引用视频 url,提示信息.  
 WS 加入 stream_message 支持.  

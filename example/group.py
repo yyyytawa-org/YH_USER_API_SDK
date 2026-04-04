@@ -28,7 +28,8 @@ print(client.group.edit_group( # 别名edit
 print(client.group.list_member(
     "big", # 群聊ID
     size = 50, # 分页大小,不写默认50
-    page = 1)) # 页数,不写默认1
+    page = 1, # 页数,不写默认1
+    search = "搜索关键词")) # 搜索关键词
 
 # 邀请加入群聊
 print(client.group.invite(

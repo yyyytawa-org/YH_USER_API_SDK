@@ -1,4 +1,9 @@
-# 云湖用户API SDK
+# 云湖用户 API SDK
+
+> [!warning]
+> **本 SDK 已不计划更新,建议换别的框架如 [ErisPulse](/ErisPulse/ErisPulse) 使用,或者是自行 Frok 维护.**  
+> 本 SDK 已经严重过时,存在部分功能缺失以及比较难用,不建议使用.  
+
 云湖用户API的SDK  
 用法建议扒源码,文档还没写.  
 由于项目的特殊性可能会随时停更.  

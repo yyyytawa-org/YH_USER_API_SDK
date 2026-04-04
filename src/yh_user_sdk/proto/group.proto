@@ -97,6 +97,7 @@ message list_member_send {
     }
     
     string group_id = 3;
+    string word = 4; // 搜索词 
 }
 
 message list_member {
